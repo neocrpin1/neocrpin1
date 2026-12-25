@@ -1,24 +1,31 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/me-dark.png">
-  <img align="right" width="360" src="assets/me-light.png" alt="Sahil Kumar, with half of the photo turning into dots">
-</picture>
+<a href="https://sahilkumar-dev.vercel.app"><img width="100%" src="assets/banner.svg" alt="Sahil Kumar, AI engineer in Hyderabad, India. I build AI systems and check they get it right."></a>
 
-# Sahil Kumar
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/about-title-light.svg"><img width="100%" src="assets/about-title-dark.svg" alt="About"></picture>
 
-I'm an AI engineer in Hyderabad. I build AI agents, data pipelines and internal tools, mostly with Python, LLM APIs and MCP.
+<a href="https://sahilkumar-dev.vercel.app/work"><img width="100%" src="assets/about.svg" alt="ID card for Sahil Kumar, next to three projects: an AI agent with human approval, 604,386 records sorted with AI, and a support message sorter that is 96.4% right."></a>
 
-I started on the content side as a subject expert, so I had done the slow version of most of these jobs before I automated them.
+I build AI agents, data pipelines and internal tools. I started on the content side as a subject expert, so I had done the slow version of most of these jobs before I automated them.
 
-**Try something:** [a support message sorter](https://sahilkumar-dev.vercel.app/demo) that runs in your browser. It got 96.4% right on 3,051 messages it had never seen, and it asks a person when it isn't sure.
+**Read how they work:** [AI agent with human approval](https://sahilkumar-dev.vercel.app/projects/ai-authoring-agent) · [Sorting 604,386 records](https://sahilkumar-dev.vercel.app/projects/ai-data-sorting) · [AI checker that fixes live data](https://sahilkumar-dev.vercel.app/projects/ai-quality-checker) · [Finding wrong labels](https://sahilkumar-dev.vercel.app/projects/data-quality-review)
 
-**Some things I've worked on**
+**Code you can open:** [Physics Diagram Review Portal](https://github.com/neocrpin1/Physics-Diagram-Review-Portal) · [Live Exam System](https://github.com/neocrpin1/Exam_response) · [Exam Marker](https://github.com/neocrpin1/Exam_marker)
 
-- **[AI agent with human approval](https://sahilkumar-dev.vercel.app/projects/ai-authoring-agent)**: an agent that creates complete records from a chat, with a person approving every one.
-- **[Sorting 604,386 records with AI](https://sahilkumar-dev.vercel.app/projects/ai-data-sorting)**: an AI pipeline that placed 546,111 of them in a category tree and said nothing fitted the rest.
-- **[AI checker that fixes live data](https://sahilkumar-dev.vercel.app/projects/ai-quality-checker)**: finds and fixes mistakes in live records from ChatGPT, after one approval.
-- **[Finding wrong labels in old data](https://sahilkumar-dev.vercel.app/projects/data-quality-review)**: a short list of doubtful labels for experts, instead of checking everything.
-- **[Scattered spreadsheets into one source](https://sahilkumar-dev.vercel.app/projects/spreadsheets-to-one-source)**: about 46,700 records from overlapping sheets, and a tool that picks from them.
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-title-light.svg"><img width="100%" src="assets/stats-title-dark.svg" alt="GitHub stats and graphs"></picture>
 
-Most of this runs on private systems at work, so the links go to write-ups, not code. Code you can read here: [Physics Diagram Review Portal](https://github.com/neocrpin1/Physics-Diagram-Review-Portal), [Live Exam System](https://github.com/neocrpin1/Exam_response) and [Exam Marker](https://github.com/neocrpin1/Exam_marker).
+<img width="100%" src="assets/stats.svg" alt="Charts of my GitHub activity over the last 12 months, and test results from two projects.">
 
-[Portfolio](https://sahilkumar-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sahilinkedim)
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/commits-title-light.svg"><img width="100%" src="assets/commits-title-dark.svg" alt="Commit constellation"></picture>
+
+<img width="100%" src="assets/commits.svg" alt="My year of GitHub activity drawn as a star map.">
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/tools-title-light.svg"><img width="100%" src="assets/tools-title-dark.svg" alt="AI agents and tools"></picture>
+
+<img width="100%" src="assets/tools.svg" alt="Tools I use: Claude API, MCP, Gemini, Custom GPTs, AI agents, prompt engineering, Python, SQL, TypeScript, React, Git, GitHub, pandas, scikit-learn, Excel automation, data validation, FastAPI, Flask, OpenAPI, REST APIs, Docker and Playwright.">
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/connect-title-light.svg"><img width="100%" src="assets/connect-title-dark.svg" alt="Connect"></picture>
+
+<p align="center">
+  <a href="https://sahilkumar-dev.vercel.app"><img src="assets/portfolio.svg" height="54" alt="Portfolio"></a>
+  <a href="https://sahilkumar-dev.vercel.app/demo"><img src="assets/demo.svg" height="54" alt="Try the message sorter"></a>
+  <a href="https://www.linkedin.com/in/sahilinkedim"><img src="assets/linkedin.svg" height="54" alt="LinkedIn"></a>
+</p>

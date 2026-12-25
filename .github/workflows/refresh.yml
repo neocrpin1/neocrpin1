@@ -1,0 +1,30 @@
+name: Refresh the stats images
+on:
+  schedule:
+    - cron: "20 1 * * *"   # every day at 6:50 am in India
+  workflow_dispatch:
+  push:
+    paths: ["studio/**", ".github/workflows/refresh.yml"]
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install fonttools==4.68.0
+      - run: python studio/stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Save the images if something changed
+        run: |
+          git add assets/stats.svg assets/commits.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh stats images"
+          git push
