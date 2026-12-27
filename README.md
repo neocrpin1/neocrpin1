@@ -8,7 +8,7 @@ I build AI agents, data pipelines and internal tools. I started on the content s
 
 **Read how they work:** [AI agent with human approval](https://sahilkumar-dev.vercel.app/projects/ai-authoring-agent) · [Sorting 604,386 records](https://sahilkumar-dev.vercel.app/projects/ai-data-sorting) · [AI checker that fixes live data](https://sahilkumar-dev.vercel.app/projects/ai-quality-checker) · [Finding wrong labels](https://sahilkumar-dev.vercel.app/projects/data-quality-review)
 
-**Code you can open:** [Support message sorter](https://github.com/neocrpin1/support-message-sorter) · [Science text checker](https://github.com/neocrpin1/science-cosmetic-checker) · [Physics Diagram Review Portal](https://github.com/neocrpin1/Physics-Diagram-Review-Portal) · [Live Exam System](https://github.com/neocrpin1/Exam_response) · [Exam Marker](https://github.com/neocrpin1/Exam_marker)
+**Code you can open:** [AI fiber planner](https://github.com/neocrpin1/ai-fiber-planner) · [Support message sorter](https://github.com/neocrpin1/support-message-sorter) · [Science text checker](https://github.com/neocrpin1/science-cosmetic-checker) · [Physics Diagram Review Portal](https://github.com/neocrpin1/Physics-Diagram-Review-Portal) · [Live Exam System](https://github.com/neocrpin1/Exam_response) · [Exam Marker](https://github.com/neocrpin1/Exam_marker)
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-title-light.svg"><img width="100%" src="assets/stats-title-dark.svg" alt="GitHub stats and graphs"></picture>
 
